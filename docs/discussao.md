@@ -1,4 +1,4 @@
-# Discussão dos resultados
+# Análise bayesiana de fragilização por hidrogênio em tanques de armazenamento
 
 **Rede Bayesiana para fragilização por hidrogênio (HE) em tanques de H₂**
 Base: Zhang et al. (2026), *Journal of Energy Storage* 144, 119742 (FFTA–DEMATEL).
