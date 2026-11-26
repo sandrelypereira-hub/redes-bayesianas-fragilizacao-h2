@@ -21,7 +21,10 @@ Z = np.array([
 ])
 
 # Tabela 9 do artigo
-TAB9_ARTIGO = pd.DataFrame({"R+C (artigo)": [4.03, 3.58, 3.92, 4.32, 2.98, 3.44, 3.89],
+S_ARTIGO = 3.0   # normalização usada no artigo (Seção 3.2.3)
+TAB9_ARTIGO = pd.DataFrame({"R (artigo)": [2.48, 1.72, 1.82, 3.02, 1.40, 1.68, 1.95],
+                            "C (artigo)": [1.55, 1.86, 2.10, 1.30, 1.58, 1.76, 1.94],
+                            "R+C (artigo)": [4.03, 3.58, 3.92, 4.32, 2.98, 3.44, 3.89],
                             "R−C (artigo)": [0.93, -0.14, -0.28, 1.72, -0.18, -0.08, 0.01]},
                            index=ORD_D)
 CENTRALIDADE_ARTIGO = TAB9_ARTIGO["R+C (artigo)"].to_dict()
@@ -35,6 +38,11 @@ CAMINHOS = {"C1 corrosão–permeação": ["X28", "X2", "X35"],
             "C2 defeitos de fabricação": ["X29", "X28", "X31"],
             "C3 ambiente–material": ["X9", "X2", "X28"],
             "C4 fadiga dinâmica": ["X35", "X31", "X28"]}
+
+
+def raio_espectral(Z, s):
+    """Maior |autovalor| de Z/s; a série X + X² + … só converge se for < 1."""
+    return float(max(abs(np.linalg.eigvals(Z / s))))
 
 
 def dematel(Z, s):

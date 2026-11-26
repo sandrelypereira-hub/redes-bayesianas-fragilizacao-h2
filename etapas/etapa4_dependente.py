@@ -22,8 +22,14 @@ log = Log("etapa4_dependente")
 log("Somas de linha:", dm.Z.sum(1).round(2), "| máx =", dm.Z.sum(1).max().round(2))
 log("Somas de coluna:", dm.Z.sum(0).round(2), "| máx =", dm.Z.sum(0).max().round(2))
 log(f"Normalização corrigida: s = {dm.S_CORR:.2f}  (artigo: s = 3,0)")
-log(f"ΣR = {dm.TAB_DEM['R'].sum():.4f} | ΣC = {dm.TAB_DEM['C'].sum():.4f}  (devem ser iguais)")
-tab_dem = pd.concat([dm.TAB_DEM, dm.TAB9_ARTIGO], axis=1).sort_values("R+C", ascending=False)
+rho_art, rho_corr = dm.raio_espectral(dm.Z, dm.S_ARTIGO), dm.raio_espectral(dm.Z, dm.S_CORR)
+log(f"Raio espectral de Z/s: s = {dm.S_ARTIGO:.2f} → {rho_art:.4f} | s = {dm.S_CORR:.2f} → {rho_corr:.4f}"
+    "  (a série só converge se < 1)")
+log(f"Recalculado: ΣR = {dm.TAB_DEM['R'].sum():.4f} | ΣC = {dm.TAB_DEM['C'].sum():.4f}  (devem ser iguais)")
+log(f"Artigo (Tabela 9): ΣR = {dm.TAB9_ARTIGO['R (artigo)'].sum():.2f} | "
+    f"ΣC = {dm.TAB9_ARTIGO['C (artigo)'].sum():.2f}")
+tab_dem = pd.concat([dm.TAB_DEM.add_suffix(" (recalc.)"), dm.TAB9_ARTIGO], axis=1).sort_values(
+    "R+C (recalc.)", ascending=False)
 log.tabela(tab_dem, "DEMATEL recalculado × Tabela 9 do artigo", casas=3)
 salvar_tabela(tab_dem, "04_dematel_recalculado")
 salvar_tabela(pd.DataFrame(dm.T_MAT, index=dm.ORD_D, columns=dm.ORD_D), "04_dematel_matriz_total")
@@ -127,7 +133,7 @@ log.tabela(cam, "Caminhos críticos (Tabela 10)")
 salvar_tabela(cam, "04_caminhos_criticos")
 
 registrar(kappa_max_A=kmax["A"], kappa_max_B=kmax["B"], kappa=M.kappa,
-          s_corr=dm.S_CORR, arcos=[f"{a}→{b}" for a, b in dm.ARCOS],
+          s_corr=dm.S_CORR, raio_espectral_artigo=rho_art, raio_espectral_corr=rho_corr, arcos=[f"{a}→{b}" for a, b in dm.ARCOS],
           arcos_removidos=[f"{a}→{b}" for a, b in dm.ARCOS_REMOVIDOS],
           arcos_removidos_artigo=[f"{a}→{b}" for a, b in dm.ARCOS_REMOVIDOS_ARTIGO],
           R40_dep=res.loc["R(40)", "Dependente"], MTTF_dep=res.loc["MTTF", "Dependente"],
