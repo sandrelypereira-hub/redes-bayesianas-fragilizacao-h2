@@ -1,0 +1,7 @@
+pgmpy>=0.1.25
+numpy
+pandas
+scipy
+matplotlib
+networkx
+openpyxl

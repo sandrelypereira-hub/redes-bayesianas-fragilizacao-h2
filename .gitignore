@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*.xlsx
+# PDFs de artigos têm direitos autorais: não publicar
+*.pdf

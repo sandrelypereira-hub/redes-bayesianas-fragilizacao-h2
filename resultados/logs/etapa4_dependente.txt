@@ -1,0 +1,79 @@
+Somas de linha: [3.38 2.64 2.82 3.42 2.64 3.06 3.06] | máx = 3.42
+Somas de coluna: [2.76 2.82 3.18 3.42 2.6  3.12 3.12] | máx = 3.42
+Normalização corrigida: s = 3.42  (artigo: s = 3,0)
+ΣR = 51.8273 | ΣC = 51.8273  (devem ser iguais)
+
+DEMATEL recalculado × Tabela 9 do artigo
+         R      C     R+C    R−C  R+C (artigo)  R−C (artigo)
+X28  8.182  8.265  16.447 -0.083          4.32          1.72
+X31  7.591  7.787  15.378 -0.196          3.44         -0.08
+X35  7.547  7.659  15.206 -0.111          3.89          0.01
+X2   8.205  6.844  15.049  1.361          4.03          0.93
+X9   7.120  7.817  14.937 -0.698          3.92         -0.28
+X4   6.614  6.898  13.512 -0.284          3.58         -0.14
+X29  6.569  6.558  13.126  0.011          2.98         -0.18
+
+Regra aplicada com R−C do artigo (Tabela 9):
+  removido X2→X28 (R−C: X2 = 0.930, X28 = 1.720)
+  removido X31→X28 (R−C: X31 = -0.080, X28 = 1.720)
+Regra aplicada com R−C recalculado (usado no modelo):
+  removido X28→X2 (R−C: X28 = -0.083, X2 = 1.361)
+  removido X31→X28 (R−C: X31 = -0.196, X28 = -0.083)
+Atenção: o recálculo do DEMATEL inverte o sentido de pelo menos um par.
+Arcos mantidos: [('X2', 'X35'), ('X29', 'X28'), ('X28', 'X31'), ('X9', 'X2'), ('X2', 'X28'), ('X35', 'X31')]
+Ordem topológica: ['X29', 'X9', 'X2', 'X35', 'X28', 'X31']
+κ_max (cenário A) = 0.4899
+κ_max (cenário B) = 0.7036
+
+κ = 0.3518  (50% de κ_max = 0.7036)
+
+Parâmetros do modelo dependente
+                        pais (q_ij)  FP alvo  leak ℓ(40)  fração intrínseca
+X2                   {'X9': 0.2694}   0.0482      0.0375             0.7780
+X35                  {'X2': 0.3456}   0.0460      0.0299             0.6493
+X28   {'X29': 0.2906, 'X2': 0.3383}   0.0528      0.0270             0.5103
+X31  {'X28': 0.3462, 'X35': 0.3099}   0.0559      0.0249             0.4457
+
+Verificação: marginais dos nós dependentes em t = 40 (devem ser = FP)
+  X29: BN = 0.03602 | FP = 0.03602
+  X9: BN = 0.04122 | FP = 0.04122
+  X2: BN = 0.04816 | FP = 0.04816
+  X35: BN = 0.04603 | FP = 0.04603
+  X28: BN = 0.05284 | FP = 0.05284
+  X31: BN = 0.05586 | FP = 0.05586
+t = 10 | R exato = 0.876904 | R BN = 0.876904
+t = 40 | R exato = 0.591301 | R BN = 0.591301
+
+Independente × dependente
+       Independente  Dependente
+R(40)        0.5419      0.5913
+MTTF        65.2959     76.1281
+B10          6.8796      8.0209
+
+Core factors: independente × dependente
+        P(Xi|F) ind  P(Xi|F) dep  RAW ind  RAW dep  Birnbaum ind  Birnbaum dep
+Evento                                                                        
+X2           0.1051       0.1178   2.1831   2.4468        0.5694        0.6212
+X4           0.1153       0.1293   2.1831   2.4468        0.5722        0.6243
+X9           0.0900       0.1009   2.1831   2.4468        0.5652        0.6167
+X28          0.1153       0.1293   2.1831   2.4468        0.5722        0.6243
+X29          0.0786       0.0881   2.1831   2.4468        0.5622        0.6134
+X31          0.1219       0.1367   2.1831   2.4468        0.5740        0.6263
+X35          0.1005       0.1126   2.1831   2.4468        0.5681        0.6198
+
+P(coluna = falha | linha = falha) — modelo dependente, t = 40
+        X29      X9      X2     X35     X28     X31
+X29     NaN  0.0412  0.0482  0.0460  0.3209  0.1452
+X9   0.0360     NaN  0.2968  0.1294  0.1338  0.1050
+X2   0.0360  0.2540     NaN  0.3651  0.3629  0.2439
+X35  0.0360  0.1159  0.3820     NaN  0.1616  0.3647
+X28  0.2188  0.1044  0.3308  0.1408     NaN  0.3903
+X31  0.0936  0.0775  0.2102  0.3005  0.3691     NaN
+
+Caminhos críticos (Tabela 10)
+                          início  fim  P(fim)  P(fim|início=falha)   razão
+Caminho                                                                   
+C1 corrosão–permeação        X28  X35  0.0460               0.1408  3.0585
+C2 defeitos de fabricação    X29  X31  0.0559               0.1452  2.5997
+C3 ambiente–material          X9  X28  0.0528               0.1338  2.5330
+C4 fadiga dinâmica           X35  X28  0.0528               0.1616  3.0585

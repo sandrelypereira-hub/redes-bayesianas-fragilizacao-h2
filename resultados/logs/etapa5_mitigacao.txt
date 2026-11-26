@@ -1,0 +1,18 @@
+Base — independente: R(40) = 0.5419, MTTF = 65.30 anos
+Base — dependente:   R(40) = 0.5913, MTTF = 76.13 anos
+
+Resultados da mitigação
+                                       R(40) ind  ΔMTTF ind (anos)  R(40) dep  ΔMTTF dep (anos)  ΔMTTF ind (%)  ΔMTTF dep (%)  Dep − Ind (p.p.)
+Cenário                                                                                                                                        
+M — Monitoramento H2 (X2)                  0.558             3.317      0.605             3.471          5.080          4.560            -0.520
+M — Tratamento térmico NbC (X4)            0.557             3.027      0.608             4.147          4.636          5.447             0.811
+M — Controle H2S (X9)                      0.558             3.299      0.609             4.523          5.053          5.941             0.888
+M — Revestimento anticorrosão (X28)        0.557             3.027      0.599             2.033          4.636          2.671            -1.965
+M — Soldagem de precisão (X29)             0.554             2.433      0.604             3.328          3.727          4.372             0.645
+M — Alívio de tensões pós-solda (X31)      0.569             5.659      0.604             3.237          8.667          4.252            -4.415
+M — Amortecimento de pressão (X35)         0.559             3.436      0.603             2.969          5.263          3.899            -1.363
+Cadeia C1 corrosão–permeação               0.591            10.864      0.626             9.136         16.637         12.001            -4.636
+Cadeia C2 defeitos de fabricação           0.598            12.436      0.626             9.283         19.046         12.193            -6.853
+Cadeia C3 ambiente–material                0.591            10.695      0.632            10.945         16.380         14.377            -2.003
+Cadeia C4 fadiga dinâmica                  0.603            13.760      0.625             8.867         21.074         11.648            -9.426
+Abrangente (7 core)                        0.672            35.272      0.691            32.247         54.019         42.359           -11.659

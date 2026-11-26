@@ -1,0 +1,19 @@
+Cenário B | Nós: 47 | Arestas: 46
+P(FAULT) BN        = 0.458058
+P(FAULT) analítico = 0.458058
+Validação: OK
+
+Marginais dos nós intermediários (t = 40 anos)
+                             Descrição  P(falha)
+E1           Hydrogen bubble formation    0.1446
+E2           Hydrogen-induced cracking    0.1903
+E3            Stress-dominated failure    0.1620
+E4     Cyclic loading / thermal stress    0.0664
+E5               Environmental factors    0.0640
+E6                    Material factors    0.1349
+E7                     External stress    0.0997
+E8                     Residual stress    0.0691
+E9      H2 charging/discharging cycles    0.0664
+E10    Defects in material composition    0.1159
+E11          Harsh service environment    0.0215
+FAULT           HE failure of the tank    0.4581

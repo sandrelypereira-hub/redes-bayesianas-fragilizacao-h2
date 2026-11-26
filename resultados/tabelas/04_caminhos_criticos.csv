@@ -1,0 +1,5 @@
+﻿Caminho,início,fim,P(fim),P(fim|início=falha),razão
+C1 corrosão–permeação,X28,X35,0.046026,0.140771,3.058485
+C2 defeitos de fabricação,X29,X31,0.055858,0.145213,2.59966
+C3 ambiente–material,X9,X28,0.052836,0.133835,2.533033
+C4 fadiga dinâmica,X35,X28,0.052836,0.161598,3.058485

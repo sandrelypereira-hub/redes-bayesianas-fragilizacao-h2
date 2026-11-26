@@ -1,0 +1,12 @@
+================================================================
+SÍNTESE — cenário B, T = 40 anos, exponencial
+================================================================
+Etapa 0  Tabela 4 inconsistente com a Eq. 2; Spearman(CFP, FP_A) = 0.920
+         Top 7 FP (cenário B) coincide com os core factors: 7/7
+Etapa 1  BN com 47 nós; P(FAULT) BN = analítico: True
+Etapa 2  R(40) = 0.5419 | MTTF = 65.30 anos | B10 = 6.88 anos
+Etapa 3  Evento mais provável dado FAULT: X31 (0.122)
+Etapa 4  DEMATEL recalculado (s = 3.42); arcos removidos: X28→X2, X31→X28
+         MTTF dependente = 76.13 anos (κ = 0.352)
+Etapa 5  Melhor cenário (dependente, exceto abrangente): Cadeia C3 ambiente–material
+         ΔMTTF abrangente: ind = 35.27 | dep = 32.25 anos
