@@ -1,0 +1,52 @@
+Maior soma de linha = 3.42; maior soma de coluna = 3.42
+s do artigo = 3.00 → raio espectral 1.0048 (diverge)
+s corrigido = 3.42 → raio espectral 0.8814 (converge)
+ΣR = 51.83 = ΣC = 51.83 | artigo: ΣR = 14.07, ΣC = 12.09
+
+DEMATEL: recalculado × Tabela 9 do artigo
+     R (recalc.)  C (recalc.)  R+C (recalc.)  R−C (recalc.)  R (artigo)  C (artigo)  R+C (artigo)  R−C (artigo) Papel (recalc.) Papel (artigo)
+X28         8.18         8.26          16.45          -0.08        3.02        1.30          4.32          1.72          efeito          causa
+X31         7.59         7.79          15.38          -0.20        1.68        1.76          3.44         -0.08          efeito         efeito
+X35         7.55         7.66          15.21          -0.11        1.95        1.94          3.89          0.01          efeito          causa
+X2          8.20         6.84          15.05           1.36        2.48        1.55          4.03          0.93           causa          causa
+X9          7.12         7.82          14.94          -0.70        1.82        2.10          3.92         -0.28          efeito         efeito
+X4          6.61         6.90          13.51          -0.28        1.72        1.86          3.58         -0.14          efeito         efeito
+X29         6.57         6.56          13.13           0.01        1.40        1.58          2.98         -0.18           causa         efeito
+
+Orientação dos pares recíprocos da Tabela 10 (regra: arco sai do maior R−C recalculado):
+  removido X28→X2 (R−C: X28 = -0.083, X2 = 1.361)
+  removido X31→X28 (R−C: X31 = -0.196, X28 = -0.083)
+Com os R−C do artigo, a regra removeria: ['X2→X28', 'X31→X28']
+Arcos mantidos: ['X2→X35', 'X29→X28', 'X28→X31', 'X9→X2', 'X2→X28', 'X35→X31'] | acíclico: True
+Ordem topológica: ['X29', 'X9', 'X2', 'X35', 'X28', 'X31']
+
+Arcos do DAG
+           t̂ (influência normalizada) Cadeias (Tabela 10)
+Pai Filho                                                 
+X2  X35                         0.9823                  C1
+X29 X28                         0.8260                  C2
+X28 X31                         0.9840                  C2
+X9  X2                          0.7659                  C3
+X2  X28                         0.9618                  C3
+X35 X31                         0.8809                  C4
+
+Nós do DAG
+         Pais    Filhos             Ancestrais       Descendentes  Camada     Papel no DAG  R−C (recalc.)  Parâmetros CPT completa (2^k)  Parâmetros Noisy-OR (k+1)
+X29         -       X28                      -           X28, X31       0       causa-raiz         0.0112                              1                          1
+X9          -        X2                      -  X2, X28, X31, X35       0       causa-raiz        -0.6977                              1                          1
+X2         X9  X35, X28                     X9      X28, X31, X35       1    intermediário         1.3607                              2                          2
+X35        X2       X31                 X2, X9                X31       2    intermediário        -0.1111                              2                          2
+X28   X29, X2       X31            X2, X29, X9                X31       2    intermediário        -0.0828                              4                          3
+X31  X28, X35         -  X2, X28, X29, X35, X9                  -       3  efeito terminal        -0.1959                              4                          3
+Core factors fora do DAG (sem arcos na Tabela 10): ['X4']
+
+Core factors: importância probabilística × DEMATEL
+       CFP  Rank FV (35 eventos)  P(Xi|FAULT)  R+C (recalc.)  Rank R+C  R−C (recalc.) Papel DEMATEL     Papel no DAG
+X31  0.861                     1       0.1219        15.3784         2        -0.1959        efeito  efeito terminal
+X4   0.854                     2       0.1153        13.5118         6        -0.2844        efeito      fora do DAG
+X28  0.854                     2       0.1153        16.4466         1        -0.0828        efeito    intermediário
+X2   0.842                     4       0.1051        15.0486         4         1.3607         causa    intermediário
+X35  0.836                     5       0.1005        15.2060         3        -0.1111        efeito    intermediário
+X9   0.821                     6       0.0900        14.9368         5        -0.6977        efeito       causa-raiz
+X29  0.802                     7       0.0786        13.1264         7         0.0112         causa       causa-raiz
+Spearman(P(Xi|FAULT), R+C recalculado) = 0.631 (p = 0.13)

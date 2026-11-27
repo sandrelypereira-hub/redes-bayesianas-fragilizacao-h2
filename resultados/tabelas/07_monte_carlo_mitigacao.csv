@@ -1,0 +1,9 @@
+﻿,Medida,Fator nominal,Faixa amostrada,ΔMTTF mediana (%),P5 (%),P95 (%),Prob. de ser a melhor (%)
+X31,Alívio de tensões pós-solda,0.15,0.075–0.225,8.665002,7.919003,9.419107,100.0
+X35,Amortecimento de pressão,0.35,0.175–0.525,5.284264,3.952445,6.619082,0.0
+X2,Monitoramento H2,0.4,0.200–0.600,5.056266,3.50834,6.683588,0.0
+X9,Controle H2S,0.3,0.150–0.450,5.038796,4.026334,6.066005,0.0
+X4,Tratamento térmico NbC,0.5,0.250–0.750,4.679392,2.479499,6.878374,0.0
+X28,Revestimento anticorrosão,0.5,0.250–0.750,4.647315,2.521923,6.857443,0.0
+X29,Soldagem de precisão,0.4,0.200–0.600,3.765309,2.58609,4.906656,0.0
+Abrangente,7 core factors,,-,54.052935,45.123271,63.832645,

@@ -1,0 +1,8 @@
+﻿,CFP,Rank FV (35 eventos),P(Xi|FAULT),R+C (recalc.),Rank R+C,R−C (recalc.),Papel DEMATEL,Papel no DAG
+X31,0.861,1,0.121946,15.378402,2,-0.195889,efeito,efeito terminal
+X4,0.854,2,0.115348,13.511763,6,-0.28442,efeito,fora do DAG
+X28,0.854,2,0.115348,16.446629,1,-0.082764,efeito,intermediário
+X2,0.842,4,0.105133,15.048614,4,1.360652,causa,intermediário
+X35,0.836,5,0.100482,15.20604,3,-0.111098,efeito,intermediário
+X9,0.821,6,0.089986,14.936782,5,-0.697702,efeito,causa-raiz
+X29,0.802,7,0.07863,13.126417,7,0.01122,causa,causa-raiz

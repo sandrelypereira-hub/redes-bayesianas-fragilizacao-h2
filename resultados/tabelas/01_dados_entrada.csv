@@ -1,0 +1,36 @@
+﻿Evento,Descricao,Grupo,CFP,FP cenário A (publicado),FP cenário B (Onisawa)
+X1,Inclusion enrichment,E1,0.773,0.204,0.02955
+X2,Excessive H2 concentration in vessel,E1,0.842,0.148,0.048157
+X3,Temperature-induced phase transformation,E1,0.44,0.036,0.003209
+X4,Incoherent NbC precipitation,E1,0.854,0.136,0.052836
+X5,Excessive H2 charging/discharging pressure,E1,0.586,0.065,0.008926
+X6,Al-Mg oxide defects in liner,E1,0.512,0.047,0.005439
+X7,Al-Mg-Ca oxide defects in liner,E1,0.497,0.043,0.004895
+X8,Abnormal hydrogen purity,E5,0.632,0.095,0.011983
+X9,H2S contamination,E5,0.821,0.161,0.041219
+X10,Residual moisture,E5,0.418,0.034,0.002695
+X11,Service temperature above design limit,E5,0.535,0.051,0.006369
+X12,Internal pH imbalance,E5,0.429,0.035,0.002944
+X13,Sulfur segregation,E10,0.732,0.225,0.022589
+X14,Excess phosphorus content,E10,0.718,0.238,0.020649
+X15,Inhomogeneous manganese distribution,E10,0.425,0.034,0.002851
+X16,Silicon anomaly,E10,0.406,0.032,0.002442
+X17,Aluminum alloy anomaly,E10,0.449,0.037,0.00344
+X18,Al2O3 inclusions,E10,0.663,0.107,0.014576
+X19,MgO inclusions,E10,0.648,0.1,0.01326
+X20,CaO inclusions,E10,0.634,0.093,0.012136
+X21,SiO2 inclusions,E10,0.619,0.086,0.011033
+X22,MnS inclusions,E10,0.605,0.08,0.010089
+X23,CaS inclusions,E10,0.59,0.074,0.00916
+X24,Ferrite-pearlite phase imbalance,E11,0.463,0.039,0.003823
+X25,Liner coating failure,E11,0.694,0.261,0.017728
+X26,Surface dents or scratches,E7,0.444,0.036,0.00331
+X27,Weld crack propagation,E7,0.534,0.05,0.006326
+X28,Stress concentration from corrosion defects,E7,0.854,0.136,0.052836
+X29,Manufacturing defects (weld porosity),E7,0.802,0.176,0.036017
+X30,Pre-strain accumulation,E7,0.483,0.041,0.004428
+X31,Excessive welding residual stress,E8,0.861,0.128,0.055858
+X32,Axial tensile stress overload,E8,0.657,0.111,0.014035
+X33,Fatigue from high-frequency H2 cycling,E9,0.681,0.275,0.016329
+X34,Microcracks from thermal stress,E9,0.503,0.045,0.005107
+X35,Pressure fluctuations (H2 permeation),E9,0.836,0.143,0.046026

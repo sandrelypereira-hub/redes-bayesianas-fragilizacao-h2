@@ -1,0 +1,7 @@
+﻿,Pais,Filhos,Ancestrais,Descendentes,Camada,Papel no DAG,R−C (recalc.),Parâmetros CPT completa (2^k),Parâmetros Noisy-OR (k+1)
+X29,-,X28,-,"X28, X31",0,causa-raiz,0.01122,1,1
+X9,-,X2,-,"X2, X28, X31, X35",0,causa-raiz,-0.697702,1,1
+X2,X9,"X35, X28",X9,"X28, X31, X35",1,intermediário,1.360652,2,2
+X35,X2,X31,"X2, X9",X31,2,intermediário,-0.111098,2,2
+X28,"X29, X2",X31,"X2, X29, X9",X31,2,intermediário,-0.082764,4,3
+X31,"X28, X35",-,"X2, X28, X29, X35, X9",-,3,efeito terminal,-0.195889,4,3

@@ -1,0 +1,30 @@
+
+Fatores de mitigação (hipótese) e redução da taxa do sistema
+                          Medida  Fator na taxa  λ base (1/ano)  Redução de Λ (1/ano)  Redução de Λ (%)
+X2              Monitoramento H2           0.40         0.00123               0.00074           4.83403
+X9                  Controle H2S           0.30         0.00105               0.00074           4.80980
+X4        Tratamento térmico NbC           0.50         0.00136               0.00068           4.43056
+X28    Revestimento anticorrosão           0.50         0.00136               0.00068           4.43056
+X29         Soldagem de precisão           0.40         0.00092               0.00055           3.59276
+X31  Alívio de tensões pós-solda           0.15         0.00144               0.00122           7.97544
+X35     Amortecimento de pressão           0.35         0.00118               0.00077           4.99963
+Base: R(40) = 0.5419 | MTTF = 65.30 anos | B10 = 6.88 anos
+
+Resultados por cenário
+                                       Λ (1/ano)  R(40)  MTTF (anos)  B10 (anos)  ΔR(40)  ΔMTTF (anos)  ΔMTTF (%)  ΔB10 (anos)
+Cenário                                                                                                                       
+M — Monitoramento H2 (X2)                  0.015  0.558       68.613       7.229   0.016         3.317      5.080        0.349
+M — Tratamento térmico NbC (X4)            0.015  0.557       68.323       7.199   0.015         3.027      4.636        0.319
+M — Controle H2S (X9)                      0.015  0.558       68.595       7.227   0.016         3.299      5.053        0.348
+M — Revestimento anticorrosão (X28)        0.015  0.557       68.323       7.199   0.015         3.027      4.636        0.319
+M — Soldagem de precisão (X29)             0.015  0.554       67.729       7.136   0.012         2.433      3.727        0.256
+M — Alívio de tensões pós-solda (X31)      0.014  0.569       70.955       7.476   0.027         5.659      8.667        0.596
+M — Amortecimento de pressão (X35)         0.015  0.559       68.732       7.242   0.017         3.436      5.263        0.362
+Cadeia C1 corrosão–permeação               0.013  0.591       76.159       8.024   0.049        10.864     16.637        1.145
+Cadeia C2 defeitos de fabricação           0.013  0.598       77.732       8.190   0.056        12.436     19.046        1.310
+Cadeia C3 ambiente–material                0.013  0.591       75.991       8.006   0.049        10.695     16.380        1.127
+Cadeia C4 fadiga dinâmica                  0.013  0.603       79.056       8.329   0.061        13.760     21.074        1.450
+Abrangente (7 core)                        0.010  0.672      100.568      10.596   0.130        35.272     54.019        3.716
+
+Após a mitigação abrangente: participação dos core factors em Λ = 31.8% (antes: 55.7%)
+Maiores taxas remanescentes: ['X1 (7.5%)', 'X28 (6.8%)', 'X4 (6.8%)', 'X13 (5.7%)', 'X14 (5.2%)', 'X2 (5.0%)']

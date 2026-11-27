@@ -1,12 +1,12 @@
-================================================================
-SÍNTESE — cenário B, T = 40 anos, exponencial
-================================================================
-Etapa 0  Tabela 4 inconsistente com a Eq. 2; Spearman(CFP, FP_A) = 0.920
-         Top 7 FP (cenário B) coincide com os core factors: 7/7
-Etapa 1  BN com 47 nós; P(FAULT) BN = analítico: True
-Etapa 2  R(40) = 0.5419 | MTTF = 65.30 anos | B10 = 6.88 anos
-Etapa 3  Evento mais provável dado FAULT: X31 (0.122)
-Etapa 4  DEMATEL recalculado (s = 3.42); arcos removidos: X28→X2, X31→X28
-         MTTF dependente = 76.13 anos (κ = 0.352)
-Etapa 5  Melhor cenário (dependente, exceto abrangente): Cadeia C3 ambiente–material
-         ΔMTTF abrangente: ind = 35.27 | dep = 32.25 anos
+======================================================================
+Time-Dependent Reliability Assessment of Hydrogen Embrittlement Failure in High-Pressure Storage Tanks Using Bayesian Networks
+SÍNTESE — cenário B, T = 40 anos, exponencial, BN independente
+======================================================================
+1 Dados      FP publicados não seguem Onisawa (Spearman = 0.920); top 7 do cenário B = 7 core factors (7/7)
+2 FT → BN    47 nós, 46 arcos; verificação: True
+3 Tempo      R(40) = 0.5419 | MTTF = 65.30 anos | B10 = 6.88 anos
+4.1 Qualit.  35 cortes mínimos de ordem 1; 7 cobrem 50% de Λ e 15 cobrem 80%; core factors = 55.7% de Λ
+4.2 Quant.   causa mais provável dada a falha: X31 (0.122)
+5 DEMATEL    s = 3.42; DAG com arcos X2→X35, X29→X28, X28→X31, X9→X2, X2→X28, X35→X31; raízes ['X29', 'X9'], efeito terminal ['X31']
+6 Mitigação  melhor individual: M — Alívio de tensões pós-solda (X31) (+8.7% MTTF); abrangente: +54.0%
+7 Robustez   Spearman FV A×B = 0.920; abrangente MC P5–P95 = 45.1–63.8%

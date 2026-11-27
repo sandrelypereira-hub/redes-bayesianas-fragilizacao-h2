@@ -1,0 +1,22 @@
+
+Estrutura da árvore (Fig. 4 do artigo base)
+                             Descrição Porta                                               Entradas  Nº de entradas
+E1           Hydrogen bubble formation    OR                             X1, X2, X3, X4, X5, X6, X7               7
+E2           Hydrogen-induced cracking    OR                                                 E5, E6               2
+E3            Stress-dominated failure    OR                                                 E7, E8               2
+E4     Cyclic loading / thermal stress    OR                                                     E9               1
+E5               Environmental factors    OR                                  X8, X9, X10, X11, X12               5
+E6                    Material factors    OR                                               E10, E11               2
+E7                     External stress    OR                                X26, X27, X28, X29, X30               5
+E8                     Residual stress    OR                                               X31, X32               2
+E9      H2 charging/discharging cycles    OR                                          X33, X34, X35               3
+E10    Defects in material composition    OR  X13, X14, X15, X16, X17, X18, X19, X20, X21, X22, X23              11
+E11          Harsh service environment    OR                                               X24, X25               2
+FAULT           HE failure of the tank    OR                                         E1, E2, E3, E4               4
+
+Verificação da conversão (P(FAULT) da BN × expressão analítica)
+         Nós  Arcos  P(FAULT) BN  P(FAULT) analítico  Diferença
+Cenário                                                        
+A         47     46     0.980052            0.980052        0.0
+B         47     46     0.458058            0.458058        0.0
+Verificação: OK

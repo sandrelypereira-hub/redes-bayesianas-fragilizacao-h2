@@ -1,0 +1,39 @@
+7.1 Cenário A × B
+                                             Cenário A              Cenário B
+P(FAULT, 40)                                  0.980052               0.458058
+MTTF (anos)                                   10.21804              65.295864
+B10 (anos)                                    1.076578               6.879606
+Top 5 FV                        X33, X25, X14, X13, X1  X31, X4, X28, X2, X35
+Core factors no top 7 FV                             2                      7
+Participação dos core em Λ (%)               28.430325              55.712652
+Melhor medida individual                            X9                    X31
+ΔMTTF abrangente (%)                         21.701257              54.018614
+Spearman entre as ordens de FV dos cenários A e B: 0.920
+
+7.2 Sensibilidade ao tempo de missão adotado
+                  Λ (1/ano)  MTTF (anos)  B10 (anos)  R(40 anos)  MTTF / T  ΔMTTF abrangente (%)
+T adotado (anos)                                                                                
+20.0                 0.0306      32.6479      3.4398      0.2937    1.6324               54.0186
+30.0                 0.0204      48.9719      5.1597      0.4418    1.6324               54.0186
+40.0                 0.0153      65.2959      6.8796      0.5419    1.6324               54.0186
+50.0                 0.0123      81.6198      8.5995      0.6126    1.6324               54.0186
+60.0                 0.0102      97.9438     10.3194      0.6647    1.6324               54.0186
+
+7.3 Porta FAULT: OR × Noisy-OR
+           P(FAULT, 40)   R(40)  MTTF equivalente (anos)  Spearman FV vs q = 1
+q (FAULT)                                                                     
+1.0              0.4581  0.5419                  65.2959                1.0000
+0.9              0.4210  0.5790                  73.2087                0.9999
+0.8              0.3821  0.6179                  83.0940                0.9996
+0.6              0.2987  0.7013                 112.7275                0.9996
+
+7.4 Monte Carlo nos fatores de mitigação (N = 5000)
+                                 Medida  Fator nominal Faixa amostrada  ΔMTTF mediana (%)  P5 (%)  P95 (%)  Prob. de ser a melhor (%)
+X31         Alívio de tensões pós-solda           0.15     0.075–0.225               8.67    7.92     9.42                      100.0
+X35            Amortecimento de pressão           0.35     0.175–0.525               5.28    3.95     6.62                        0.0
+X2                     Monitoramento H2           0.40     0.200–0.600               5.06    3.51     6.68                        0.0
+X9                         Controle H2S           0.30     0.150–0.450               5.04    4.03     6.07                        0.0
+X4               Tratamento térmico NbC           0.50     0.250–0.750               4.68    2.48     6.88                        0.0
+X28           Revestimento anticorrosão           0.50     0.250–0.750               4.65    2.52     6.86                        0.0
+X29                Soldagem de precisão           0.40     0.200–0.600               3.77    2.59     4.91                        0.0
+Abrangente               7 core factors            NaN               -              54.05   45.12    63.83                        NaN

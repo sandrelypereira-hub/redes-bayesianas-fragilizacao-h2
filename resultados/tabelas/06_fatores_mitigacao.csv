@@ -1,0 +1,8 @@
+﻿,Medida,Fator na taxa,λ base (1/ano),Redução de Λ (1/ano),Redução de Λ (%)
+X2,Monitoramento H2,0.4,0.00123388,0.00074033,4.8340256
+X9,Controle H2S,0.3,0.00105231,0.00073662,4.80980129
+X4,Tratamento térmico NbC,0.5,0.00135707,0.00067854,4.43056422
+X28,Revestimento anticorrosão,0.5,0.00135707,0.00067854,4.43056422
+X29,Soldagem de precisão,0.4,0.00091705,0.00055023,3.59276395
+X31,Alívio de tensões pós-solda,0.15,0.00143698,0.00122143,7.97543609
+X35,Amortecimento de pressão,0.35,0.00117798,0.00076569,4.99962757
